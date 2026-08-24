@@ -156,6 +156,22 @@
         color: #ff4fa3;
     }
 
+    #specialOffer {
+        background: linear-gradient(135deg, #ff69b4, #9b59ff);
+        color: white;
+        max-width: 550px;
+        margin: 25px auto;
+        padding: 20px;
+        border-radius: 20px;
+        box-shadow: 0 5px 15px #ccc;
+    }
+
+    #specialOffer h2 {
+        color: white;
+        font-size: 30px;
+        margin: 5px;
+    }
+
     .credits {
         background: #302040;
         color: white;
@@ -209,7 +225,9 @@
     <a href="#credits">Credits</a>
 </nav>
 
+<!-- HOME -->
 <section class="hero" id="home">
+
     <div class="bottle">
         <h2>GlowBurst</h2>
         <p>SHAMPOO</p>
@@ -219,8 +237,8 @@
     <h2>Meet GlowBurst Shampoo!</h2>
 
     <p>
-        GlowBurst Shampoo is a fun made-up shampoo brand created
-        especially for this school project!
+        GlowBurst Shampoo is a fun made-up shampoo brand
+        created especially for this school project!
     </p>
 
     <p>
@@ -228,12 +246,16 @@
     </p>
 
     <a class="button" href="#price">See Our Price</a>
+
 </section>
 
+<!-- BENEFITS -->
 <section id="benefits">
+
     <h2>🌸 Why Choose GlowBurst?</h2>
 
     <div class="cards">
+
         <div class="card">
             <h3>✨ Soft Hair</h3>
             <p>Helps hair feel soft and smooth.</p>
@@ -253,13 +275,20 @@
             <h3>💖 Everyday Care</h3>
             <p>Made for simple everyday hair care.</p>
         </div>
+
     </div>
+
 </section>
 
+<!-- INGREDIENTS -->
 <section class="ingredients" id="ingredients">
+
     <h2>🌿 Our Ingredients</h2>
 
-    <p>GlowBurst has a fun made-up ingredient list for this project:</p>
+    <p>
+        GlowBurst has a fun made-up ingredient list
+        for this project:
+    </p>
 
     <ul>
         <li>🌸 Flower Freshness</li>
@@ -269,41 +298,110 @@
         <li>🌿 Fresh Leaf Extract</li>
     </ul>
 
-    <p><b>Note:</b> These ingredients are fictional and are only part of the school project.</p>
+    <p>
+        <b>Note:</b> These ingredients are fictional and
+        are only part of the school project.
+    </p>
+
 </section>
 
+<!-- PRICE -->
 <section class="price" id="price">
-    <h2>₹99</h2>
+
+    <h2>🔥 50% OFF! 🔥</h2>
 
     <h3>GlowBurst Shampoo</h3>
 
-    <p>Get your imaginary bottle of GlowBurst Shampoo today!</p>
+    <p>
+        Original Price:
+        <span style="text-decoration: line-through;">
+            ₹200
+        </span>
+    </p>
 
-    <a class="button" href="#credits">Buy Now</a>
+    <h2>₹100</h2>
 
     <p>
-        ⚠️ Remember: GlowBurst is a fictional product made for a school project.
+        That's 50% OFF! 🎉
     </p>
+
+    <!-- August 24 offer appears automatically -->
+    <div id="specialOffer"></div>
+
+    <a class="button" href="#credits">
+        Buy Now
+    </a>
+
+    <p>
+        ⚠️ Remember: GlowBurst is a fictional product
+        made for a school project.
+    </p>
+
 </section>
 
+<!-- CREDITS -->
 <section class="credits" id="credits">
+
     <h2>🏆 Credits</h2>
 
-    <p><b>Made By Duhsanga</b></p>
+    <p>
+        <b>Made By Duhsanga</b>
+    </p>
 
     <p>
         This website and the GlowBurst Shampoo advertisement
         were created as a school project.
     </p>
 
-    <p>Thank you for visiting! 💖</p>
+    <p>
+        Thank you for visiting! 💖
+    </p>
+
 </section>
 
 <footer>
+
     <p>✨ GlowBurst Shampoo ✨</p>
+
     <p>Shiny Hair, Happy You!</p>
+
     <p>© 2026 — School Project</p>
+
 </footer>
+
+<script>
+
+    // Get today's date
+    const today = new Date();
+
+    // JavaScript counts January as 0,
+    // so August is month 7.
+    const isAugust24 =
+        today.getMonth() === 7 &&
+        today.getDate() === 24;
+
+    // Show the special offer on August 24
+    if (isAugust24) {
+
+        document.getElementById("specialOffer").innerHTML = `
+            <h2>🎁 BUY 1 GET 1 FREE! 🎁</h2>
+            <p>
+                ⭐ SPECIAL AUGUST 24 OFFER ⭐
+            </p>
+            <p>
+                Buy one GlowBurst Shampoo and
+                get another one FREE!
+            </p>
+        `;
+
+    } else {
+
+        // Hide the offer on other dates
+        document.getElementById("specialOffer").style.display = "none";
+
+    }
+
+</script>
 
 </body>
 </html>
